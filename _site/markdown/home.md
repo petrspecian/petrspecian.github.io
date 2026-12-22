@@ -1,4 +1,4 @@
-<!-- https://petrspecian.com/ · Markdown twin of the HTML page, generated 2026-11-12 -->
+<!-- https://petrspecian.com/ · Markdown twin of the HTML page, generated 2026-12-22 -->
 
 # Home
 

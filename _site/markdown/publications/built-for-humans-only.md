@@ -1,4 +1,4 @@
-<!-- https://petrspecian.com/publications/built-for-humans-only.html · Markdown twin of the HTML page, generated 2026-11-12 -->
+<!-- https://petrspecian.com/publications/built-for-humans-only.html · Markdown twin of the HTML page, generated 2026-12-22 -->
 
 # Built for Humans Only? Why AI Adoption in Higher Education Requires a New Deal
 

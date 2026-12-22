@@ -7,7 +7,7 @@ Last updated: 2026-07-28
 ## Identity
 
 - **Full name:** Petr Špecián
-- **Formal title:** Ing. Petr Špecián, Ph.D.
+- **Formal title:** doc. Ing. Petr Špecián, Ph.D.
 - **Position:** Assistant Professor (odborný asistent)
 - **Unit:** Department of Political Science, Institute of Political Studies (IPS)
 - **Institution:** Faculty of Social Sciences, Charles University, Prague, Czechia
@@ -44,6 +44,7 @@ The whole site as one Markdown file: https://petrspecian.com/llms-full.txt
 
 ## Education
 
+- Habilitation (docent), Philosophy, University of Hradec Králové (2026)
 - Ph.D., Economic Theory, Prague University of Economics and Business (2013)
 - Bc., Humanities, Charles University (2011)
 - Ing., International Trade, Prague University of Economics and Business (2009)

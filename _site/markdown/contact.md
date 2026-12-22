@@ -1,10 +1,10 @@
-<!-- https://petrspecian.com/contact.html · Markdown twin of the HTML page, generated 2026-11-12 -->
+<!-- https://petrspecian.com/contact.html · Markdown twin of the HTML page, generated 2026-12-22 -->
 
 ## Get in touch
 
 For research collaboration, invited talks, teaching exchanges, podcasts, interviews, or questions about my work, email me at <petr.specian@fsv.cuni.cz>.
 
-**Petr Špecián, Ph.D.** Department of Political Science Faculty of Social Sciences, Charles University U Kříže 8 158 00 Prague 5 – Jinonice Czechia
+**doc. Ing. Petr Špecián, Ph.D.** Department of Political Science Faculty of Social Sciences, Charles University U Kříže 8 158 00 Prague 5 – Jinonice Czechia
 
 [Send an email](mailto:petr.specian@fsv.cuni.cz)
 

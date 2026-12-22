@@ -1,4 +1,4 @@
-<!-- https://petrspecian.com/about.html · Markdown twin of the HTML page, generated 2026-11-12 -->
+<!-- https://petrspecian.com/about.html · Markdown twin of the HTML page, generated 2026-12-22 -->
 
 # About
 
@@ -11,6 +11,8 @@ My work combines conceptual analysis with institutional design. I am particularl
 I teach and speak in Czech and English.
 
 ### Education
+
+**Habilitation (docent), Philosophy** (2026). University of Hradec Králové. Thesis: *Behavioral Political Economy and Democratic Theory: Fortifying Democracy for the Digital Age*.
 
 **Ph.D., Economic Theory** (2010–2013). Prague University of Economics and Business, Faculty of Economics. Dissertation: *Phenomenology and Economics*, supervised by doc. Ján Pavlík.
 
