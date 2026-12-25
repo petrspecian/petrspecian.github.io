@@ -101,10 +101,6 @@ Using a behavioral economics approach, the book explores solutions to these issu
 ### Habilitation in Philosophy
 
 University of Hradec Králové. Thesis: *Behavioral Political Economy and Democratic Theory: Fortifying Democracy for the Digital Age*.
-
-Many thanks to the members of my habilitation committee (prof. Jaroslav Peregrin, prof. Petr Houdek, prof. Ondřej Beran, doc. Radim Bělohrad, and doc. Martin Paleček) and to the reviewers (doc. Ladislav Koreň, doc. Tomáš Sobek, and prof. Till Grüne-Yanoff).
-
-<p class="card-link"><a href="publications/book.html">About the book →</a></p>
 :::
 
 ::: {.feature-card}

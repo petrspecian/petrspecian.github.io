@@ -56,10 +56,6 @@ December 2026
 
 University of Hradec Králové. Thesis: *Behavioral Political Economy and Democratic Theory: Fortifying Democracy for the Digital Age*.
 
-Many thanks to the members of my habilitation committee (prof. Jaroslav Peregrin, prof. Petr Houdek, prof. Ondřej Beran, doc. Radim Bělohrad, and doc. Martin Paleček) and to the reviewers (doc. Ladislav Koreň, doc. Tomáš Sobek, and prof. Till Grüne-Yanoff).
-
-[About the book →](https://petrspecian.com/publications/book.html)
-
 October 2026 · Invited talk
 
 ### Universal Basic AI Access
