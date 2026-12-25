@@ -1,4 +1,4 @@
-<!-- https://petrspecian.com/contact.html · Markdown twin of the HTML page, generated 2026-12-22 -->
+<!-- https://petrspecian.com/contact.html · Markdown twin of the HTML page, generated 2026-12-25 -->
 
 ## Get in touch
 

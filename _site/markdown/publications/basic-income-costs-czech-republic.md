@@ -1,4 +1,4 @@
-<!-- https://petrspecian.com/publications/basic-income-costs-czech-republic.html · Markdown twin of the HTML page, generated 2026-12-22 -->
+<!-- https://petrspecian.com/publications/basic-income-costs-czech-republic.html · Markdown twin of the HTML page, generated 2026-12-25 -->
 
 # An Estimate of the Basic Income Costs: Case of the Czech Republic
 

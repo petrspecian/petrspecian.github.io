@@ -1,6 +1,6 @@
 # Petr Špecián · full site text
 
-Generated 2026-12-22 from https://petrspecian.com. Index of sections: https://petrspecian.com/llms.txt
+Generated 2026-12-25 from https://petrspecian.com. Index of sections: https://petrspecian.com/llms.txt
 
 ---
 
@@ -8,7 +8,7 @@ Generated 2026-12-22 from https://petrspecian.com. Index of sections: https://pe
 
 Canonical page: https://petrspecian.com/
 ORCID: https://orcid.org/0000-0003-2702-0354
-Last updated: 2026-12-22
+Last updated: 2026-12-25
 
 ## Identity
 
@@ -80,7 +80,7 @@ Petr Špecián was formerly affiliated with the Faculty of Humanities, Charles U
 
 ---
 
-<!-- https://petrspecian.com/ · Markdown twin of the HTML page, generated 2026-12-22 -->
+<!-- https://petrspecian.com/ · Markdown twin of the HTML page, generated 2026-12-25 -->
 
 # Home
 
@@ -132,6 +132,16 @@ Using a behavioral economics approach, the book explores solutions to these issu
 
 ## Recent activity
 
+December 2026
+
+### Habilitation in Philosophy
+
+University of Hradec Králové. Thesis: *Behavioral Political Economy and Democratic Theory: Fortifying Democracy for the Digital Age*.
+
+Many thanks to the members of my habilitation committee (prof. Jaroslav Peregrin, prof. Petr Houdek, prof. Ondřej Beran, doc. Radim Bělohrad, and doc. Martin Paleček) and to the reviewers (doc. Ladislav Koreň, doc. Tomáš Sobek, and prof. Till Grüne-Yanoff).
+
+[About the book →](https://petrspecian.com/publications/book.html)
+
 October 2026 · Invited talk
 
 ### Universal Basic AI Access
@@ -148,17 +158,9 @@ Why AI adoption in higher education requires a new deal: the structural mismatch
 
 [Read the overview →](https://petrspecian.com/publications/built-for-humans-only.html)
 
-July 2026 · Conference talk
-
-### Speakers for the Dead
-
-AI proxies and the political economy of intergenerational governance, with Lucy Císař Brown. European PPE Network Conference, University of Bayreuth.
-
-[Talks and media →](https://petrspecian.com/talks.html#conference-talks)
-
 ---
 
-<!-- https://petrspecian.com/about.html · Markdown twin of the HTML page, generated 2026-12-22 -->
+<!-- https://petrspecian.com/about.html · Markdown twin of the HTML page, generated 2026-12-25 -->
 
 # About
 
@@ -221,7 +223,7 @@ I teach and speak in Czech and English.
 
 ---
 
-<!-- https://petrspecian.com/research.html · Markdown twin of the HTML page, generated 2026-12-22 -->
+<!-- https://petrspecian.com/research.html · Markdown twin of the HTML page, generated 2026-12-25 -->
 
 # Research
 
@@ -311,7 +313,7 @@ I work with [**Lucy Císař Brown**](https://orcid.org/0000-0003-2524-5453) on t
 
 ---
 
-<!-- https://petrspecian.com/publications.html · Markdown twin of the HTML page, generated 2026-12-22 -->
+<!-- https://petrspecian.com/publications.html · Markdown twin of the HTML page, generated 2026-12-25 -->
 
 ## Selected work
 
@@ -427,7 +429,7 @@ Citations for reference managers: [BibTeX](https://petrspecian.com/bib/publicati
 
 ---
 
-<!-- https://petrspecian.com/teaching.html · Markdown twin of the HTML page, generated 2026-12-22 -->
+<!-- https://petrspecian.com/teaching.html · Markdown twin of the HTML page, generated 2026-12-25 -->
 
 # Teaching
 
@@ -509,7 +511,7 @@ I supervise bachelor’s theses in the PPE programme and co-teach the BA Thesis 
 
 ---
 
-<!-- https://petrspecian.com/talks.html · Markdown twin of the HTML page, generated 2026-12-22 -->
+<!-- https://petrspecian.com/talks.html · Markdown twin of the HTML page, generated 2026-12-25 -->
 
 # Talks and Media
 
@@ -713,7 +715,7 @@ Member of the organizing committee, [The Society for Cognitive Science and Philo
 
 ---
 
-<!-- https://petrspecian.com/writing.html · Markdown twin of the HTML page, generated 2026-12-22 -->
+<!-- https://petrspecian.com/writing.html · Markdown twin of the HTML page, generated 2026-12-25 -->
 
 # Writing
 
@@ -739,7 +741,7 @@ For the academic record, including full texts where they are open, see [Publicat
 
 ---
 
-<!-- https://petrspecian.com/contact.html · Markdown twin of the HTML page, generated 2026-12-22 -->
+<!-- https://petrspecian.com/contact.html · Markdown twin of the HTML page, generated 2026-12-25 -->
 
 ## Get in touch
 
@@ -768,7 +770,7 @@ I speak in English and Czech on AI and democracy, the future of universities, an
 
 ---
 
-<!-- https://petrspecian.com/publications/basic-income-costs-czech-republic.html · Markdown twin of the HTML page, generated 2026-12-22 -->
+<!-- https://petrspecian.com/publications/basic-income-costs-czech-republic.html · Markdown twin of the HTML page, generated 2026-12-25 -->
 
 # An Estimate of the Basic Income Costs: Case of the Czech Republic
 
@@ -792,7 +794,7 @@ Melzochová, Jitka, and Petr Špecián. 2015. “An Estimate of the Basic Income
 
 ---
 
-<!-- https://petrspecian.com/publications/book.html · Markdown twin of the HTML page, generated 2026-12-22 -->
+<!-- https://petrspecian.com/publications/book.html · Markdown twin of the HTML page, generated 2026-12-25 -->
 
 # Behavioral Political Economy and Democratic Theory
 
@@ -816,7 +818,7 @@ Behavioral Political Economy and Democratic Theory examines the friction between
 
 ---
 
-<!-- https://petrspecian.com/publications/built-for-humans-only.html · Markdown twin of the HTML page, generated 2026-12-22 -->
+<!-- https://petrspecian.com/publications/built-for-humans-only.html · Markdown twin of the HTML page, generated 2026-12-25 -->
 
 # Built for Humans Only? Why AI Adoption in Higher Education Requires a New Deal
 
@@ -842,7 +844,7 @@ Generative AI · Higher education · Institutional economics · Assessment · Or
 
 ---
 
-<!-- https://petrspecian.com/publications/digital-homunculi.html · Markdown twin of the HTML page, generated 2026-12-22 -->
+<!-- https://petrspecian.com/publications/digital-homunculi.html · Markdown twin of the HTML page, generated 2026-12-25 -->
 
 # Digital Homunculi and Institutional Design: Breaking Through the Experimentation Bottleneck
 
@@ -868,7 +870,7 @@ Generative agents · Large language models · Democracy research · Synthetic da
 
 ---
 
-<!-- https://petrspecian.com/publications/economic-analysis-of-a-referendum.html · Markdown twin of the HTML page, generated 2026-12-22 -->
+<!-- https://petrspecian.com/publications/economic-analysis-of-a-referendum.html · Markdown twin of the HTML page, generated 2026-12-25 -->
 
 # Ekonomická analýza referenda
 
@@ -892,7 +894,7 @@ Referendum · Wisdom of the crowds · Voter competence · Behavioral economics �
 
 ---
 
-<!-- https://petrspecian.com/publications/epistemology-and-the-pandemic.html · Markdown twin of the HTML page, generated 2026-12-22 -->
+<!-- https://petrspecian.com/publications/epistemology-and-the-pandemic.html · Markdown twin of the HTML page, generated 2026-12-25 -->
 
 # Epistemology and the Pandemic: Lessons from an Epistemic Crisis
 
@@ -916,7 +918,7 @@ COVID-19 · Epistemic crisis · Expertise · Meta-expertise · Social epistemolo
 
 ---
 
-<!-- https://petrspecian.com/publications/give-the-machine-a-chance.html · Markdown twin of the HTML page, generated 2026-12-22 -->
+<!-- https://petrspecian.com/publications/give-the-machine-a-chance.html · Markdown twin of the HTML page, generated 2026-12-25 -->
 
 # Give the machine a chance, human experts ain’t that great…
 
@@ -936,7 +938,7 @@ Argues that the policy-relevant comparison is between LLMs and real human expert
 
 ---
 
-<!-- https://petrspecian.com/publications/machine-advisors.html · Markdown twin of the HTML page, generated 2026-12-22 -->
+<!-- https://petrspecian.com/publications/machine-advisors.html · Markdown twin of the HTML page, generated 2026-12-25 -->
 
 # Machine Advisors: Integrating Large Language Models Into Democratic Assemblies
 
@@ -962,7 +964,7 @@ Large language models · Democracy · Expertise · Epistemic democracy · AI adv
 
 ---
 
-<!-- https://petrspecian.com/publications/myth-of-the-victim-public.html · Markdown twin of the HTML page, generated 2026-12-22 -->
+<!-- https://petrspecian.com/publications/myth-of-the-victim-public.html · Markdown twin of the HTML page, generated 2026-12-25 -->
 
 # The Myth of the Victim Public: Democracy Contra Disinformation
 
@@ -986,7 +988,7 @@ Disinformation · Political epistemology · Democratic theory · Motivated reaso
 
 ---
 
-<!-- https://petrspecian.com/publications/phenomenological-perspectives-on-economics.html · Markdown twin of the HTML page, generated 2026-12-22 -->
+<!-- https://petrspecian.com/publications/phenomenological-perspectives-on-economics.html · Markdown twin of the HTML page, generated 2026-12-25 -->
 
 # Phenomenological Perspectives on Economics: Schütz versus Düppe
 
@@ -1010,7 +1012,7 @@ Phenomenology · Philosophy of economics · Alfred Schütz · Till Düppe · Ide
 
 ---
 
-<!-- https://petrspecian.com/publications/theory-of-collapse.html · Markdown twin of the HTML page, generated 2026-12-22 -->
+<!-- https://petrspecian.com/publications/theory-of-collapse.html · Markdown twin of the HTML page, generated 2026-12-25 -->
 
 # Konec se blíží? Kritické připomínky k teorii kolapsů
 
@@ -1034,7 +1036,7 @@ Collapse of complex societies · Miroslav Bárta · Philosophy of social science
 
 ---
 
-<!-- https://petrspecian.com/publications/universal-basic-ai-access.html · Markdown twin of the HTML page, generated 2026-12-22 -->
+<!-- https://petrspecian.com/publications/universal-basic-ai-access.html · Markdown twin of the HTML page, generated 2026-12-25 -->
 
 # Universal Basic AI Access: Countering the Digital Divide
 

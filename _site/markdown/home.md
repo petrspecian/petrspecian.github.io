@@ -1,4 +1,4 @@
-<!-- https://petrspecian.com/ · Markdown twin of the HTML page, generated 2026-12-22 -->
+<!-- https://petrspecian.com/ · Markdown twin of the HTML page, generated 2026-12-25 -->
 
 # Home
 
@@ -50,6 +50,16 @@ Using a behavioral economics approach, the book explores solutions to these issu
 
 ## Recent activity
 
+December 2026
+
+### Habilitation in Philosophy
+
+University of Hradec Králové. Thesis: *Behavioral Political Economy and Democratic Theory: Fortifying Democracy for the Digital Age*.
+
+Many thanks to the members of my habilitation committee (prof. Jaroslav Peregrin, prof. Petr Houdek, prof. Ondřej Beran, doc. Radim Bělohrad, and doc. Martin Paleček) and to the reviewers (doc. Ladislav Koreň, doc. Tomáš Sobek, and prof. Till Grüne-Yanoff).
+
+[About the book →](https://petrspecian.com/publications/book.html)
+
 October 2026 · Invited talk
 
 ### Universal Basic AI Access
@@ -65,11 +75,3 @@ August 2026 · Working paper
 Why AI adoption in higher education requires a new deal: the structural mismatch between generative AI and the organizational logic of universities, and a portfolio-based alternative to grades.
 
 [Read the overview →](https://petrspecian.com/publications/built-for-humans-only.html)
-
-July 2026 · Conference talk
-
-### Speakers for the Dead
-
-AI proxies and the political economy of intergenerational governance, with Lucy Císař Brown. European PPE Network Conference, University of Bayreuth.
-
-[Talks and media →](https://petrspecian.com/talks.html#conference-talks)

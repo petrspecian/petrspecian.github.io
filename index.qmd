@@ -96,6 +96,18 @@ Using a behavioral economics approach, the book explores solutions to these issu
 
 ::: {.card-grid}
 ::: {.feature-card}
+<p class="card-kicker">December 2026</p>
+
+### Habilitation in Philosophy
+
+University of Hradec Králové. Thesis: *Behavioral Political Economy and Democratic Theory: Fortifying Democracy for the Digital Age*.
+
+Many thanks to the members of my habilitation committee (prof. Jaroslav Peregrin, prof. Petr Houdek, prof. Ondřej Beran, doc. Radim Bělohrad, and doc. Martin Paleček) and to the reviewers (doc. Ladislav Koreň, doc. Tomáš Sobek, and prof. Till Grüne-Yanoff).
+
+<p class="card-link"><a href="publications/book.html">About the book →</a></p>
+:::
+
+::: {.feature-card}
 <p class="card-kicker">October 2026 · Invited talk</p>
 
 ### Universal Basic AI Access
@@ -113,16 +125,6 @@ Promises, threats, and timelines. While free tier access improved, it did more t
 Why AI adoption in higher education requires a new deal: the structural mismatch between generative AI and the organizational logic of universities, and a portfolio-based alternative to grades.
 
 <p class="card-link"><a href="publications/built-for-humans-only.html">Read the overview →</a></p>
-:::
-
-::: {.feature-card}
-<p class="card-kicker">July 2026 · Conference talk</p>
-
-### Speakers for the Dead
-
-AI proxies and the political economy of intergenerational governance, with Lucy Císař Brown. European PPE Network Conference, University of Bayreuth.
-
-<p class="card-link"><a href="talks.html#conference-talks">Talks and media →</a></p>
 :::
 :::
 :::
