@@ -10,6 +10,8 @@ My work combines conceptual analysis with institutional design. I am particularl
 
 I teach and write in Czech and English.
 
+[Curriculum vitae (PDF)](https://petrspecian.com/assets/petr-specian-cv.pdf)
+
 ### Education
 
 **Habilitation (docent), Philosophy** (2026). University of Hradec Králové. Thesis: *Behavioral Political Economy and Democratic Theory: Fortifying Democracy for the Digital Age*.

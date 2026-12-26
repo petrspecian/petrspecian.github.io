@@ -60,5 +60,6 @@ move. The script is kept for reference only.
 - [x] institutional-transformation.ai: every old URL returns 301 (5 Cloudflare rules, verified 32/32 on 2026-09-22)
 - [x] Canonical is `petrspecian.com` apex; `www.petrspecian.com` and `petr-specian.com` 301 to it (verified 2026-09-22)
 - [x] Both apex and `www` of `institutional-transformation.ai` redirect (2026-09-22)
-- [ ] Google Search Console: submit the new sitemap, watch coverage for two weeks
+- [x] Google Search Console: sitemap submitted 2026-09-19; last read 2026-12-23, success, 20 pages (Petr's screenshot, 2026-12-26)
+- [x] Google Search Console: Change of address from petr-specian.com, bare domain and www, filed by Petr 2026-12-26 (keep the old domain registered and redirecting)
 - [ ] Update the URL in the ORCID record if the canonical host changes
