@@ -42,7 +42,7 @@ What epistemic effects can be expected of LLMs in democratic settings, and how c
 
 ## Book
 
-Published by Routledge, my first book *Behavioral Political Economy and Democratic Theory: Fortifying Democracy for the Digital Age* examines the friction between modern technology and human rationality within liberal democracies. As we move further into a digitally-driven information age, challenges such as disinformation and extreme political polarization become more prominent.
+Published by Routledge, my first book *Behavioral Political Economy and Democratic Theory: Fortifying Democracy for the Digital Age* examines the friction between modern technology and human rationality within liberal democracies, from disinformation to extreme polarization.
 
 Using a behavioral economics approach, the book explores solutions to these issues while maintaining democratic values and optimizing democratic decision-making. It advocates for a behaviorally grounded theory of democracy and discusses how our understanding of human rationality’s limitations can help shape robust democratic institutions.
 

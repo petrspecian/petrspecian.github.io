@@ -20,9 +20,9 @@ Compulsory for PPE · JPB064 · Winter semester · 6 ECTS
 
 This course builds practical skills for navigating complex and often adversarial information environments typical for the digital age. We will apply the lens of Bayesian epistemology and behavioral sciences and explore methods of practical reasoning, evidence evaluation and decision-making under uncertainty.
 
-The course connects to the current discussions of algorithmic mediation, synthetic media, or misinformation dynamics. We will hold a forecasting tournament, engage in calibration training, try reasoning alongside AI forecasters, and hold an epistemically virtuous debate tournament.
+The course connects to the current discussions of algorithmic mediation, synthetic media, or misinformation dynamics. We will hold a forecasting exercise, engage in calibration training, try reasoning alongside AI forecasters, and hold an epistemically virtuous debate tournament.
 
-The aim of the course is to help students develop the meta-cognitive skills necessary for developing their intellectual autonomy and accessory to quality decision-making.
+The aim of the course is to help students develop the meta-cognitive skills they need for intellectual autonomy and good decisions.
 
 JPB286 · Winter semester · 6 ECTS
 
@@ -68,9 +68,9 @@ JPB063 · Summer semester · 6 ECTS
 
 **Central European University**, Vienna (May 2026). A teaching week hosted by Andres Moles and Matteo Pascucci, with two sessions in the Ethics of AI course: one on intelligence, agency, and responsibility in the context of generative AI, one a scenario-mapping exercise in which students explored democratic futures under AI.
 
-**University of Oslo** (October 2025). Erasmus+ teaching mobility on generative AI in the context of a sustainable future, hosted by Henrik Skaug Sætra, emphasising the social and political impacts of AI.
+**University of Oslo** (October 2025). Erasmus+ teaching mobility on generative AI in the context of a sustainable future, hosted by Henrik Skaug Sætra, emphasizing the social and political impacts of AI.
 
-**Uniwersytet Jagielloński**, Krakow (May 2019). Erasmus+ teaching mobility to the Institute of Economics, Finance and Management.
+**Uniwersytet Jagielloński**, Kraków (May 2019). Erasmus+ teaching mobility to the Institute of Economics, Finance and Management.
 
 **Universidade do Porto** (April 2019). Erasmus+ teaching mobility to the Faculty of Economics.
 

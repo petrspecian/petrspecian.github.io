@@ -52,7 +52,7 @@ Interview · Czech · 2023
 
 ### Expected Social Impacts of AI
 
-Technological unemployment, inequality, institutional change, and political life in the digital age. Interview with Jakub Krejčí, Language, Mind, Society Center.
+Technological unemployment, inequality, institutional change, and political life in the digital age. Interview with Jakub Krejčí, Centre for the Study of Language, Mind and Society, University of Hradec Králové.
 
 [Watch](https://www.youtube.com/watch?v=FGPvuJr6v1M)
 
@@ -80,15 +80,15 @@ Technology understood broadly, to include institutions such as capitalism and li
 
 **“Svět s AI: Jaké instituce potřebujeme?” \[A World with AI: What Institutions Do We Need?\]** Panel discussion (31 October 2026), with Lucy Císař Brown. [Inspirační fórum](https://www.inspiracniforum.cz/program/svet-s-ai-jake-instituce-potrebujeme), Ji.hlava International Documentary Film Festival, Jihlava, Czechia.
 
-**“Universal Basic AI Access: Promises, Threats, and Timelines”** Invited talk (9 October 2026). [Prague Workshop on Responsible AI](https://rai.fel.cvut.cz/events/prague-workshop-responsible-ai-2026/), Czech Technical University in Prague, Czechia. In 2025, we proposed [universal basic AI access](https://petrspecian.com/publications/universal-basic-ai-access.html) (UBAI) as a policy to enable equitable access to frontier GenAI capabilities. While free tier access improved, it did more to close the curiosity gap than the work gap. What grew more apparent is that access alone does not suffice to prevent digital divides from expanding, and that time is likely too short for national UBAI-Heavy schemes. The talk moves toward a UBAI 2.0 that downsizes national ambitions while suggesting domain-specific trials as an effective adoption onramp. Followed by the panel *The impact and future of AI-human collaboration*.
+**“Universal Basic AI Access: Promises, Threats, and Timelines”** Invited talk (9 October 2026). [Prague Workshop on Responsible AI](https://rai.fel.cvut.cz/events/prague-workshop-responsible-ai-2026/), Czech Technical University in Prague, Czechia. Followed by the panel *The impact and future of AI-human collaboration*.
 
-**“Pravda nebo lež? Jak je libo!” \[Truth or Lie? Take Your Pick\]** Invited talk (16 July 2026), in Czech. STEM influencer brunch, Prague, Czechia.
+**“Pravda nebo lež? Jak je libo!” \[Truth or Lie? Take Your Pick\]** Invited talk (16 July 2026), in Czech. Influencer brunch, STEM Institute for Empirical Research, Prague, Czechia.
 
 **“AI už je tady. Co teď?” \[AI Is Here. What Now?\]** Opening keynote (16 June 2026), in Czech. [Učím na Ostravské festival](https://alive.osu.cz/festival-ucim-na-ostravske-otevrel-debatu-o-ai-vyuce-i-budoucnosti-vysokych-skol/), University of Ostrava, Czechia.
 
 **“Built for Humans Only? Why AI Adoption in Higher Education Requires a New Deal”** (20 May 2026). POLEMO Seminar, Central European University, Vienna, Austria.
 
-**“Mental Health vs. Artificial Intelligence”** Guest seminar (13 May 2026). Ondřejov Day Psychotherapeutic Sanatorium, Prague, Czechia.
+**“Mental Health vs. Artificial Intelligence”** Guest seminar (13 May 2026). Ondřejov Psychotherapeutic Day Clinic, Prague, Czechia.
 
 **“Artificial Intelligence and the Future of Democracy: A Scenario Analysis”** Guest lecture (18 November 2025). Faculty of Arts, Charles University, Prague, Czechia.
 
@@ -102,7 +102,7 @@ Technology understood broadly, to include institutions such as capitalism and li
 
 **“Sustaining People’s Rule in the Digital Age”** Invited talk (17 November 2023). Meaning of Democracy Conference, [Polish Academy of Sciences, Scientific Centre in Vienna](https://vienna.pan.pl/), Austria.
 
-**“Democracy in the Digital Age”** Guest lecture (13 October 2022). [Center for Theoretical Study](http://www.cts.cuni.cz/), Czech Academy of Sciences, Prague.
+**“Democracy in the Digital Age”** Guest lecture (13 October 2022). [Center for Theoretical Study](https://www.cts.cuni.cz/), Charles University and the Czech Academy of Sciences, Prague.
 
 **“Suverenita spotřebitele a občana” \[Sovereignty of the Consumer and the Citizen\]** Invited lecture (20 February 2019). Centre for the Study of Language, Mind and Society, University of Hradec Králové, Czechia.
 
@@ -166,7 +166,7 @@ Author-meets-critics session on *Behavioral Political Economy and Democratic The
 
 “Oběti či oportunisté? Racionalita ve světle diskuse o dezinformacích \[Victims or Opportunists? Rationality in the Light of the Debate on Disinformation\]” (30 September 2021). Hradecké filozofické dny, Hradec Králové, Czechia.
 
-“Pandemická epistemologie: Lekce z pandemické krize \[Pandemic Epistemology: Lessons from an Epistemic Crisis\]” (16 September 2021). XXV. česko-slovenské sympózium o analytickej filozofii, Banská Bystrica, Slovakia.
+“Pandemická epistemologie: Lekce z pandemické krize \[Pandemic Epistemology: Lessons from the Pandemic Crisis\]” (16 September 2021). XXV. česko-slovenské sympózium o analytickej filozofii, Banská Bystrica, Slovakia.
 
 “Economists in the Democratic Discourse” (25 June 2021). 5th International Economic Philosophy Conference, online.
 
@@ -186,7 +186,7 @@ Author-meets-critics session on *Behavioral Political Economy and Democratic The
 
 ## Organized conferences and events
 
-[**What Comes After GenAI? Exploring the Limits of One-Size-Fits-All AI for Democracy and Knowledge**](https://llm4dem.vse.cz/dd2025). Prague University of Economics and Business, 7–8 February 2025. With Mirek Vacura and Eugenia Stamboliev.
+[**What Comes After GenAI? Exploring the Limits of One-Size-Fits-All AI for Democracy and Knowledge**](https://llm4dem.vse.cz/dd2025). Prague University of Economics and Business, 7–8 February 2025. With Miroslav Vacura and Eugenia Stamboliev.
 
 **AI Futures Workshop**. Faculty of Social Sciences, Charles University, 2 June 2025. Closed expert workshop on AI development scenarios, with participants from academia, České priority, Effective Altruism Czech Republic, and the Confido Institute.
 

@@ -4,7 +4,12 @@
 
 For research collaboration, invited talks, teaching exchanges, podcasts, interviews, or questions about my work, email me at <petr.specian@fsv.cuni.cz>.
 
-**doc. Ing. Petr Špecián, Ph.D.** Department of Political Science Faculty of Social Sciences, Charles University U Kříže 8 158 00 Prague 5 – Jinonice Czechia
+**doc. Ing. Petr Špecián, Ph.D.**\
+Department of Political Science\
+Faculty of Social Sciences, Charles University\
+U Kříže 8\
+158 00 Prague 5 – Jinonice\
+Czechia
 
 [Send an email](mailto:petr.specian@fsv.cuni.cz)
 

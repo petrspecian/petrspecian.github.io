@@ -17,7 +17,7 @@ Last updated: 2026-12-26
 - **Position:** Assistant Professor (odborný asistent)
 - **Unit:** Department of Political Science, Institute of Political Studies (IPS)
 - **Institution:** Faculty of Social Sciences, Charles University, Prague, Czechia
-- **Additional role:** Coordinator, Politics, Philosophy and Economics (PPE) programme
+- **Additional role:** Coordinator for Studies, Politics, Philosophy and Economics (PPE) programme
 - **Research programme:** AI institutional transformation
 - **Languages:** Czech (native), English
 
@@ -124,7 +124,7 @@ What epistemic effects can be expected of LLMs in democratic settings, and how c
 
 ## Book
 
-Published by Routledge, my first book *Behavioral Political Economy and Democratic Theory: Fortifying Democracy for the Digital Age* examines the friction between modern technology and human rationality within liberal democracies. As we move further into a digitally-driven information age, challenges such as disinformation and extreme political polarization become more prominent.
+Published by Routledge, my first book *Behavioral Political Economy and Democratic Theory: Fortifying Democracy for the Digital Age* examines the friction between modern technology and human rationality within liberal democracies, from disinformation to extreme polarization.
 
 Using a behavioral economics approach, the book explores solutions to these issues while maintaining democratic values and optimizing democratic decision-making. It advocates for a behaviorally grounded theory of democracy and discusses how our understanding of human rationality’s limitations can help shape robust democratic institutions.
 
@@ -225,29 +225,29 @@ I teach and write in Czech and English.
 
 My research draws upon my background in economics, philosophy, and political theory, focusing on the impacts of generative AI on political and educational institutions. I seek ways to expedite institutional adaptation to technological shocks and improve the robustness and performance of our core institutional infrastructure.
 
-## AI Institutional Transformation Research Group
+## AI institutional transformation
 
-The AI Institutional Transformation Research Group is an interdisciplinary research initiative founded in April 2023 and based at Charles University. We investigate how political and epistemic institutions can adapt to the challenges triggered by advancing capabilities and diffusion of artificial intelligence. Our work aims to bridge the gap between the rapid technological change and the slower adaptation cycles of social institutions. Our goal is to generate insights useful for institutional designers, policymakers, and democratic innovators navigating the transition to an AI-infused society. The group works through projects listed below.
+AI institutional transformation is my research programme and the theme of an interdisciplinary research group founded at Charles University in April 2023. I investigate how political and epistemic institutions can adapt to the challenges triggered by advancing capabilities and diffusion of artificial intelligence. My work aims to bridge the gap between the rapid technological change and the slower adaptation cycles of social institutions. The goal is to generate insights useful for institutional designers, policymakers, and democratic innovators navigating the transition to an AI-infused society.
 
 ### Universities and AI
 
 As AI systems increasingly mediate research, teaching, and academic decision-making, I investigate how universities can harness AI’s benefits while preserving the human epistemic agency essential to democratic societies.
 
-Universities’ vulnerability to generative AI stems from their reliance on student-made artifacts as proxies for learning. Bundling the authentication of student performance with its quantitative evaluation is no longer sustainable within the university. The paper proposes a New Deal Model that gives up in-house grades and focuses instead on documenting the student’s journey: a machine-readable portfolio, sealed by the university and owned by the student.
+Universities’ vulnerability to generative AI stems from their reliance on student-made artifacts as proxies for learning. Bundling the authentication of student performance with its quantitative evaluation is no longer sustainable within the university. My working paper proposes a New Deal Model that gives up in-house grades and focuses instead on documenting the student’s journey: a machine-readable portfolio, sealed by the university and owned by the student.
 
 [Built for Humans Only? (working paper)](https://petrspecian.com/publications/built-for-humans-only.html)
 
 ### AI and democracy
 
-Large language models, capable of analyzing vast amounts of text and generating human-like responses to users’ prompts, could impact democracy significantly. They can access more information than human experts and tailor their findings to individuals’ needs. Their use could broaden access to expert knowledge and make it more exploitable by democratic assemblies. However, LLMs ‘hallucinate,’ producing mistaken claims with no hint of uncertainty. Their algorithms are opaque, hindering correction of errors or undesirable behaviors. Their control by a handful of private companies is also problematic.
+Large language models, capable of analyzing vast amounts of text and generating human-like responses to users’ prompts, could impact democracy significantly. They can access more information than human experts and tailor their findings to individuals’ needs. This could broaden access to expert knowledge and make it easier for democratic assemblies to use. However, LLMs ‘hallucinate,’ producing mistaken claims with no hint of uncertainty. Their algorithms are opaque, hindering correction of errors or undesirable behaviors. Their control by a handful of private companies is also problematic.
 
-May LLMs still enhance democracy? I study the ways in which democracies could harness the increasingly capable AI expert systems to tackle the complex challenges of the 21st century. A companion paper on Universal Basic AI Access asks who gets to use these systems in the first place.
+Can LLMs still enhance democracy? I study the ways in which democracies could harness the increasingly capable AI expert systems to tackle the complex challenges of the 21st century. A companion paper on Universal Basic AI Access asks who gets to use these systems in the first place.
 
 [Machine Advisors (Social Epistemology)](https://petrspecian.com/publications/machine-advisors.html) · [Universal Basic AI Access (Acta Informatica Pragensia)](https://petrspecian.com/publications/universal-basic-ai-access.html)
 
 ### Generative agents for institutional experimentation
 
-Democracy research is slow, expensive, hard to scale, and ethically constrained, which means promising institutional designs go untested. Generative agents simulating human behaviour in social settings offer a way around that bottleneck, at the cost of new methodological problems: algorithmic bias, reproducibility, and the difficulty of validating synthetic agents against the very phenomena under study.
+Democracy research is slow, expensive, hard to scale, and ethically constrained, which means promising institutional designs go untested. Generative agents simulating human behavior in social settings offer a way around that bottleneck, at the cost of new methodological problems: algorithmic bias, reproducibility, and the difficulty of validating synthetic agents against the very phenomena under study.
 
 This line of work grows out of an earlier proposal for a digital playground for democracy: an artificial world where institutional mechanisms can be tested and compete against each other, allowing for transparency, easy participation, and the calibration of risk.
 
@@ -255,9 +255,9 @@ This line of work grows out of an earlier proposal for a digital playground for 
 
 ### AI proxies and intergenerational governance
 
-The rich and powerful have always strived to shape their legacy and steer the use of their resources even after their departure via ‘dead-hand devices,’ such as dynasty trusts. Compared to real-time control, these remained crude and passive. Today, agentic AI proxies which can be active, strategic, and adaptive may turn inheritance dynamics from a niche legal concern into a core problem for democratic self-governance. Democratic institutions presume that the living hold a monopoly on economic and political power. As such, they are ill-prepared for the growing influence of the dead, who are both agentic via their proxies and non-responsive, having already departed this world.
+The rich and powerful have always strived to shape their legacy and, through ‘dead-hand devices’ such as dynasty trusts, to steer the use of their resources after death. Compared to real-time control, these remained crude and passive. Today, agentic AI proxies which can be active, strategic, and adaptive may turn inheritance dynamics from a niche legal concern into a core problem for democratic self-governance. Democratic institutions presume that the living hold a monopoly on economic and political power. As such, they are ill-prepared for the growing influence of the dead, who can act through proxies but can no longer be reached.
 
-Joint work with Lucy Císař Brown, first presented at the European PPE Network Conference in Bayreuth in July 2026. A chapter and an article are in preparation.
+Joint work with Lucy Císař Brown, first presented at the European PPE Network Conference in Bayreuth in July 2026. A chapter is in preparation.
 
 [Speakers for the Dead (talk)](https://petrspecian.com/talks.html#conference-talks)
 
@@ -275,23 +275,13 @@ The rapid pace of technological innovation challenges established knowledge-prod
 
 **Perspectives of Paternalism in a Democratic Society: Lessons from Behavioral Sciences for Political Philosophy**
 
-Czech Science Foundation · Principal investigator · 2019–2023
+Czech Science Foundation · Principal investigator · 2020–2023
 
-Co-investigators: Filip Tvrdý (2019–2022), Petra Chudárková (2022–2023).
+Co-investigators: Filip Tvrdý (2020–2022), Petra Chudárková (2022–2023).
 
 Abstract
 
 The project focused on the implications for political philosophy that result from the growing amount of evidence documenting systematic deviations of people’s choices from instrumentally rational behavior. This evidence challenges the assumption that people, as consumers and voters, can be expected to act in their own best interest. The project examined the proposals based on epistemic paternalism and libertarian paternalism, contributing to the debate on whether and to what extent these proposals possess the potential to support the long-term sustainability of liberal democratic institutions or to harm it. It explored the opportunities to use paternalist measures to reduce the risk of spreading of dangerous memes, such as conspiracy theories, but also the threats that follow from potential abuse of these same measures by authorities who could exploit limited rationality to pursue their self-interested ends.
-
-**Media and the Selection of Experts**
-
-IREF · Co-investigator · 2021–2022
-
-Investigators: Marek Hudík and Petr Špecián.
-
-Abstract
-
-The project addressed the media filtering of experts. We consider a media firm that asks experts to assess if a given problem is major or minor so it can report the type of the problem. The media firm decides between generalist and specialist experts. We analyze how equilibria depend on the media search costs and the probability that the true state ultimately reveals itself to the public, and aim to demonstrate that this revelation probability is the critical determinant of the accuracy of the reported expert testimony.
 
 **Behaviorally Informed Paternalism and Democratic Values**
 
@@ -299,7 +289,7 @@ AKTION Austria–Czech Republic · Fellowship · 2021
 
 Abstract
 
-The project researched the philosophical implications of the expanding evidence that people’s choices deviate from instrumentally rational behavior in a systematic manner. The aim was to examine the compatibility of paternalist proposals with the democratic idea of individual normative sovereignty, i.e., with the commitment to accept individual value judgements incorporated in political choices as binding.
+The project researched the philosophical implications of the expanding evidence that people’s choices deviate from instrumentally rational behavior in a systematic manner. The aim was to examine the compatibility of paternalist proposals with the democratic idea of individual normative sovereignty, i.e., with the commitment to accept individual value judgments incorporated in political choices as binding.
 
 ## Collaboration
 
@@ -447,9 +437,9 @@ Compulsory for PPE · JPB064 · Winter semester · 6 ECTS
 
 This course builds practical skills for navigating complex and often adversarial information environments typical for the digital age. We will apply the lens of Bayesian epistemology and behavioral sciences and explore methods of practical reasoning, evidence evaluation and decision-making under uncertainty.
 
-The course connects to the current discussions of algorithmic mediation, synthetic media, or misinformation dynamics. We will hold a forecasting tournament, engage in calibration training, try reasoning alongside AI forecasters, and hold an epistemically virtuous debate tournament.
+The course connects to the current discussions of algorithmic mediation, synthetic media, or misinformation dynamics. We will hold a forecasting exercise, engage in calibration training, try reasoning alongside AI forecasters, and hold an epistemically virtuous debate tournament.
 
-The aim of the course is to help students develop the meta-cognitive skills necessary for developing their intellectual autonomy and accessory to quality decision-making.
+The aim of the course is to help students develop the meta-cognitive skills they need for intellectual autonomy and good decisions.
 
 JPB286 · Winter semester · 6 ECTS
 
@@ -495,9 +485,9 @@ JPB063 · Summer semester · 6 ECTS
 
 **Central European University**, Vienna (May 2026). A teaching week hosted by Andres Moles and Matteo Pascucci, with two sessions in the Ethics of AI course: one on intelligence, agency, and responsibility in the context of generative AI, one a scenario-mapping exercise in which students explored democratic futures under AI.
 
-**University of Oslo** (October 2025). Erasmus+ teaching mobility on generative AI in the context of a sustainable future, hosted by Henrik Skaug Sætra, emphasising the social and political impacts of AI.
+**University of Oslo** (October 2025). Erasmus+ teaching mobility on generative AI in the context of a sustainable future, hosted by Henrik Skaug Sætra, emphasizing the social and political impacts of AI.
 
-**Uniwersytet Jagielloński**, Krakow (May 2019). Erasmus+ teaching mobility to the Institute of Economics, Finance and Management.
+**Uniwersytet Jagielloński**, Kraków (May 2019). Erasmus+ teaching mobility to the Institute of Economics, Finance and Management.
 
 **Universidade do Porto** (April 2019). Erasmus+ teaching mobility to the Faculty of Economics.
 
@@ -561,7 +551,7 @@ Interview · Czech · 2023
 
 ### Expected Social Impacts of AI
 
-Technological unemployment, inequality, institutional change, and political life in the digital age. Interview with Jakub Krejčí, Language, Mind, Society Center.
+Technological unemployment, inequality, institutional change, and political life in the digital age. Interview with Jakub Krejčí, Centre for the Study of Language, Mind and Society, University of Hradec Králové.
 
 [Watch](https://www.youtube.com/watch?v=FGPvuJr6v1M)
 
@@ -589,15 +579,15 @@ Technology understood broadly, to include institutions such as capitalism and li
 
 **“Svět s AI: Jaké instituce potřebujeme?” \[A World with AI: What Institutions Do We Need?\]** Panel discussion (31 October 2026), with Lucy Císař Brown. [Inspirační fórum](https://www.inspiracniforum.cz/program/svet-s-ai-jake-instituce-potrebujeme), Ji.hlava International Documentary Film Festival, Jihlava, Czechia.
 
-**“Universal Basic AI Access: Promises, Threats, and Timelines”** Invited talk (9 October 2026). [Prague Workshop on Responsible AI](https://rai.fel.cvut.cz/events/prague-workshop-responsible-ai-2026/), Czech Technical University in Prague, Czechia. In 2025, we proposed [universal basic AI access](https://petrspecian.com/publications/universal-basic-ai-access.html) (UBAI) as a policy to enable equitable access to frontier GenAI capabilities. While free tier access improved, it did more to close the curiosity gap than the work gap. What grew more apparent is that access alone does not suffice to prevent digital divides from expanding, and that time is likely too short for national UBAI-Heavy schemes. The talk moves toward a UBAI 2.0 that downsizes national ambitions while suggesting domain-specific trials as an effective adoption onramp. Followed by the panel *The impact and future of AI-human collaboration*.
+**“Universal Basic AI Access: Promises, Threats, and Timelines”** Invited talk (9 October 2026). [Prague Workshop on Responsible AI](https://rai.fel.cvut.cz/events/prague-workshop-responsible-ai-2026/), Czech Technical University in Prague, Czechia. Followed by the panel *The impact and future of AI-human collaboration*.
 
-**“Pravda nebo lež? Jak je libo!” \[Truth or Lie? Take Your Pick\]** Invited talk (16 July 2026), in Czech. STEM influencer brunch, Prague, Czechia.
+**“Pravda nebo lež? Jak je libo!” \[Truth or Lie? Take Your Pick\]** Invited talk (16 July 2026), in Czech. Influencer brunch, STEM Institute for Empirical Research, Prague, Czechia.
 
 **“AI už je tady. Co teď?” \[AI Is Here. What Now?\]** Opening keynote (16 June 2026), in Czech. [Učím na Ostravské festival](https://alive.osu.cz/festival-ucim-na-ostravske-otevrel-debatu-o-ai-vyuce-i-budoucnosti-vysokych-skol/), University of Ostrava, Czechia.
 
 **“Built for Humans Only? Why AI Adoption in Higher Education Requires a New Deal”** (20 May 2026). POLEMO Seminar, Central European University, Vienna, Austria.
 
-**“Mental Health vs. Artificial Intelligence”** Guest seminar (13 May 2026). Ondřejov Day Psychotherapeutic Sanatorium, Prague, Czechia.
+**“Mental Health vs. Artificial Intelligence”** Guest seminar (13 May 2026). Ondřejov Psychotherapeutic Day Clinic, Prague, Czechia.
 
 **“Artificial Intelligence and the Future of Democracy: A Scenario Analysis”** Guest lecture (18 November 2025). Faculty of Arts, Charles University, Prague, Czechia.
 
@@ -611,7 +601,7 @@ Technology understood broadly, to include institutions such as capitalism and li
 
 **“Sustaining People’s Rule in the Digital Age”** Invited talk (17 November 2023). Meaning of Democracy Conference, [Polish Academy of Sciences, Scientific Centre in Vienna](https://vienna.pan.pl/), Austria.
 
-**“Democracy in the Digital Age”** Guest lecture (13 October 2022). [Center for Theoretical Study](http://www.cts.cuni.cz/), Czech Academy of Sciences, Prague.
+**“Democracy in the Digital Age”** Guest lecture (13 October 2022). [Center for Theoretical Study](https://www.cts.cuni.cz/), Charles University and the Czech Academy of Sciences, Prague.
 
 **“Suverenita spotřebitele a občana” \[Sovereignty of the Consumer and the Citizen\]** Invited lecture (20 February 2019). Centre for the Study of Language, Mind and Society, University of Hradec Králové, Czechia.
 
@@ -675,7 +665,7 @@ Author-meets-critics session on *Behavioral Political Economy and Democratic The
 
 “Oběti či oportunisté? Racionalita ve světle diskuse o dezinformacích \[Victims or Opportunists? Rationality in the Light of the Debate on Disinformation\]” (30 September 2021). Hradecké filozofické dny, Hradec Králové, Czechia.
 
-“Pandemická epistemologie: Lekce z pandemické krize \[Pandemic Epistemology: Lessons from an Epistemic Crisis\]” (16 September 2021). XXV. česko-slovenské sympózium o analytickej filozofii, Banská Bystrica, Slovakia.
+“Pandemická epistemologie: Lekce z pandemické krize \[Pandemic Epistemology: Lessons from the Pandemic Crisis\]” (16 September 2021). XXV. česko-slovenské sympózium o analytickej filozofii, Banská Bystrica, Slovakia.
 
 “Economists in the Democratic Discourse” (25 June 2021). 5th International Economic Philosophy Conference, online.
 
@@ -695,7 +685,7 @@ Author-meets-critics session on *Behavioral Political Economy and Democratic The
 
 ## Organized conferences and events
 
-[**What Comes After GenAI? Exploring the Limits of One-Size-Fits-All AI for Democracy and Knowledge**](https://llm4dem.vse.cz/dd2025). Prague University of Economics and Business, 7–8 February 2025. With Mirek Vacura and Eugenia Stamboliev.
+[**What Comes After GenAI? Exploring the Limits of One-Size-Fits-All AI for Democracy and Knowledge**](https://llm4dem.vse.cz/dd2025). Prague University of Economics and Business, 7–8 February 2025. With Miroslav Vacura and Eugenia Stamboliev.
 
 **AI Futures Workshop**. Faculty of Social Sciences, Charles University, 2 June 2025. Closed expert workshop on AI development scenarios, with participants from academia, České priority, Effective Altruism Czech Republic, and the Confido Institute.
 
@@ -743,7 +733,12 @@ For the academic record, including full texts where they are open, see [Publicat
 
 For research collaboration, invited talks, teaching exchanges, podcasts, interviews, or questions about my work, email me at <petr.specian@fsv.cuni.cz>.
 
-**doc. Ing. Petr Špecián, Ph.D.** Department of Political Science Faculty of Social Sciences, Charles University U Kříže 8 158 00 Prague 5 – Jinonice Czechia
+**doc. Ing. Petr Špecián, Ph.D.**\
+Department of Political Science\
+Faculty of Social Sciences, Charles University\
+U Kříže 8\
+158 00 Prague 5 – Jinonice\
+Czechia
 
 [Send an email](mailto:petr.specian@fsv.cuni.cz)
 

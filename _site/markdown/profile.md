@@ -11,7 +11,7 @@ Last updated: 2026-12-26
 - **Position:** Assistant Professor (odborný asistent)
 - **Unit:** Department of Political Science, Institute of Political Studies (IPS)
 - **Institution:** Faculty of Social Sciences, Charles University, Prague, Czechia
-- **Additional role:** Coordinator, Politics, Philosophy and Economics (PPE) programme
+- **Additional role:** Coordinator for Studies, Politics, Philosophy and Economics (PPE) programme
 - **Research programme:** AI institutional transformation
 - **Languages:** Czech (native), English
 
