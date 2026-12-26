@@ -37,7 +37,7 @@ Abstracts and full-text links: the "Details" address in each entry (all of them 
 ## Preprints and working papers
 
 - Špecián, Petr. 2026. "Built for Humans Only? Why AI Adoption in Higher Education Requires a New Deal." SSRN working paper. https://doi.org/10.2139/ssrn.7258922 Full text: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7258922 Details: https://petrspecian.com/markdown/publications/built-for-humans-only.md
-- Špecián, Petr. 2026. "Digital Homunculi and Institutional Design: Breaking Through the Experimentation Bottleneck." arXiv:2409.00826. https://doi.org/10.48550/arXiv.2409.00826 Full text: https://arxiv.org/abs/2409.00826 Details: https://petrspecian.com/markdown/publications/digital-homunculi.md
+- Špecián, Petr. 2026. "Digital Homunculi and Institutional Design: Breaking Through the Experimentation Bottleneck." arXiv:2409.00826. First posted 2024, revised January 2026. https://doi.org/10.48550/arXiv.2409.00826 Full text: https://arxiv.org/abs/2409.00826 Details: https://petrspecian.com/markdown/publications/digital-homunculi.md
 
 ## Public writing
 

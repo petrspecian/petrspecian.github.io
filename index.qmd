@@ -11,7 +11,7 @@ header-includes: |
 ::: {.hero}
 ::: {.hero-copy}
 
-<p class="hero-lead">I am an interdisciplinary scholar affiliated with the [Faculty of Social Sciences, Charles University](https://fsv.cuni.cz/en) in Prague. My research draws upon my background in economics, philosophy, and political theory, focusing on the impacts of generative AI on political and educational institutions.</p>
+<p class="hero-lead">I investigate how political and epistemic institutions can adapt to the challenges triggered by advancing artificial intelligence. I am an interdisciplinary scholar affiliated with the [Faculty of Social Sciences, Charles University](https://fsv.cuni.cz/en) in Prague, and my research draws upon my background in economics, philosophy, and political theory.</p>
 
 <div class="hero-actions">
   <a class="button-primary" href="research.html">Research</a>
@@ -72,26 +72,6 @@ What epistemic effects can be expected of LLMs in democratic settings, and how c
 :::
 
 ::: {.section-shell}
-::: {.book-feature}
-```{=html}
-<img src="assets/book-cover.jpg"
-     alt="Cover of Behavioral Political Economy and Democratic Theory, Routledge 2022"
-     width="350" height="535">
-```
-
-::: {}
-## Book
-
-Published by Routledge, my first book *Behavioral Political Economy and Democratic Theory: Fortifying Democracy for the Digital Age* examines the friction between modern technology and human rationality within liberal democracies, from disinformation to extreme polarization.
-
-Using a behavioral economics approach, the book explores solutions to these issues while maintaining democratic values and optimizing democratic decision-making. It advocates for a behaviorally grounded theory of democracy and discusses how our understanding of human rationality's limitations can help shape robust democratic institutions.
-
-[About the book](publications/book.html) · [Publisher page](https://www.routledge.com/Behavioral-Political-Economy-and-Democratic-Theory-Fortifying-Democracy/Specian/p/book/9781032229737)
-:::
-:::
-:::
-
-::: {.section-shell}
 ## Recent activity
 
 ::: {.card-grid}
@@ -121,6 +101,26 @@ Promises, threats, and timelines. While free tier access improved, it did more t
 Why AI adoption in higher education requires a new deal: the structural mismatch between generative AI and the organizational logic of universities, and a portfolio-based alternative to grades.
 
 <p class="card-link"><a href="publications/built-for-humans-only.html">Read the overview →</a></p>
+:::
+:::
+:::
+
+::: {.section-shell}
+::: {.book-feature}
+```{=html}
+<img src="assets/book-cover.jpg"
+     alt="Cover of Behavioral Political Economy and Democratic Theory, Routledge 2022"
+     width="350" height="535">
+```
+
+::: {}
+## Book
+
+Published by Routledge, my first book *Behavioral Political Economy and Democratic Theory: Fortifying Democracy for the Digital Age* examines the friction between modern technology and human rationality within liberal democracies, from disinformation to extreme polarization.
+
+Using a behavioral economics approach, the book explores solutions to these issues while maintaining democratic values and optimizing democratic decision-making. It advocates for a behaviorally grounded theory of democracy and discusses how our understanding of human rationality's limitations can help shape robust democratic institutions.
+
+[About the book](publications/book.html) · [Publisher page](https://www.routledge.com/Behavioral-Political-Economy-and-Democratic-Theory-Fortifying-Democracy/Specian/p/book/9781032229737)
 :::
 :::
 :::

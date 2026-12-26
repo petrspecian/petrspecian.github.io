@@ -154,6 +154,9 @@ def citation(entry):
     s = " ".join(b for b in bits if b.strip())
     if entry.get("onlineyear"):
         s += f" Published online {entry['onlineyear']}."
+    if entry.get("versionnote"):
+        v = entry["versionnote"]
+        s += f" {v[0].upper()}{v[1:]}."
     return re.sub(r"\s+", " ", s).strip()
 
 

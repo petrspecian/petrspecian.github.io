@@ -2,9 +2,11 @@
 
 # Digital Homunculi and Institutional Design: Breaking Through the Experimentation Bottleneck
 
-arXiv:2409.00826 · Open access
+arXiv:2409.00826 · first posted 2024, revised January 2026 · Open access
 
 Proposes generative agents as a way around the experimentation bottleneck in democracy research, and examines the methodological challenges involved.
+
+[Read on arXiv](https://arxiv.org/abs/2409.00826) [DOI](https://doi.org/10.48550/arXiv.2409.00826)
 
 ## Abstract
 
@@ -14,10 +16,8 @@ Generative agents · Large language models · Democracy research · Synthetic da
 
 ## Citation
 
-Špecián, Petr. 2026. “Digital Homunculi and Institutional Design: Breaking Through the Experimentation Bottleneck.” arXiv:2409.00826.
+Špecián, Petr. 2026. “Digital Homunculi and Institutional Design: Breaking Through the Experimentation Bottleneck.” arXiv:2409.00826. First posted 2024, revised January 2026.
 
 <https://doi.org/10.48550/arXiv.2409.00826>
-
-[Read on arXiv](https://arxiv.org/abs/2409.00826) [DOI](https://doi.org/10.48550/arXiv.2409.00826)
 
 [← All publications](https://petrspecian.com/publications.html)

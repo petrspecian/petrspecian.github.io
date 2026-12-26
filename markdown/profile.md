@@ -19,7 +19,7 @@ Last updated: 2026-07-28
 
 Petr Špecián is an interdisciplinary scholar working between political theory, economics, and philosophy. His research concerns epistemic democratization, the relationship between democracy and expertise, and the transformative potential of generative artificial intelligence for political institutions, social-science research, and higher education.
 
-His central claim is that modern institutions were designed on the assumption that only human beings can reason, advise, deliberate, or be held responsible, and that this assumption is now doing substantial and largely unexamined structural work. His research asks how democratic and educational institutions can absorb increasingly capable AI systems while preserving legitimacy, autonomy, and meaningful human control.
+He investigates how political and epistemic institutions can adapt to the challenges triggered by advancing capabilities and diffusion of artificial intelligence. He seeks ways to expedite institutional adaptation to technological shocks and improve the robustness and performance of our core institutional infrastructure.
 
 ## Research areas
 

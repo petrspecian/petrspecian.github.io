@@ -53,6 +53,8 @@ header-includes: |
 
 <p class="publication-meta">*Teorie vědy / Theory of Science* 38(4), 425–448 · In Czech · Open access</p>
 
+<p class="hero-actions">[Read the full text](https://teorievedy.flu.cas.cz/index.php/tv/article/download/350/384){.button-primary} [Publisher version (DOI)](https://doi.org/10.46938/tv.2016.350){.button-secondary}</p>
+
 ## Abstract
 
 The study shows three fundamental weaknesses in contemporary Czech discourse on collapse of complex societies as prominently represented by Miroslav Bárta. First, the absence of scientific consensus regarding the determinants of the historical development has not been properly considered, and very limited attention has been dedicated to a theory that would provide a unifying framework for inclusion and interpretation of individual predictors. Second, there has been no clear answer to the question of which social structure, be it a state, a culture, or a civilization, exactly is the subject of examination, although a specific delimitation seems to be analytically necessary. Third, even a superficial examination shows many of the proposed predictors of the approaching collapse as deeply problematic. The study concludes that the current level of development of the scientific study of complex societies' collapse does not provide ground to justify predictions that could pragmatically legitimize the social sciences and humanities.
@@ -66,8 +68,6 @@ The study shows three fundamental weaknesses in contemporary Czech discourse on 
 
 <https://doi.org/10.46938/tv.2016.350>
 :::
-
-<p class="hero-actions">[Read the full text](https://teorievedy.flu.cas.cz/index.php/tv/article/download/350/384){.button-primary} [Publisher version (DOI)](https://doi.org/10.46938/tv.2016.350){.button-secondary}</p>
 
 
 [← All publications](../publications.html)

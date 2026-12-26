@@ -2,7 +2,7 @@
 
 # Home
 
-I am an interdisciplinary scholar affiliated with the [Faculty of Social Sciences, Charles University](https://fsv.cuni.cz/en) in Prague. My research draws upon my background in economics, philosophy, and political theory, focusing on the impacts of generative AI on political and educational institutions.
+I investigate how political and epistemic institutions can adapt to the challenges triggered by advancing artificial intelligence. I am an interdisciplinary scholar affiliated with the [Faculty of Social Sciences, Charles University](https://fsv.cuni.cz/en) in Prague, and my research draws upon my background in economics, philosophy, and political theory.
 
 [Research](https://petrspecian.com/research.html) [Publications](https://petrspecian.com/publications.html) [Contact](https://petrspecian.com/contact.html)
 
@@ -38,16 +38,6 @@ What epistemic effects can be expected of LLMs in democratic settings, and how c
 
 [View the project →](https://petrspecian.com/research.html#look-whos-talking)
 
-![Cover of Behavioral Political Economy and Democratic Theory, Routledge 2022](https://petrspecian.com/assets/book-cover.jpg)
-
-## Book
-
-Published by Routledge, my first book *Behavioral Political Economy and Democratic Theory: Fortifying Democracy for the Digital Age* examines the friction between modern technology and human rationality within liberal democracies, from disinformation to extreme polarization.
-
-Using a behavioral economics approach, the book explores solutions to these issues while maintaining democratic values and optimizing democratic decision-making. It advocates for a behaviorally grounded theory of democracy and discusses how our understanding of human rationality’s limitations can help shape robust democratic institutions.
-
-[About the book](https://petrspecian.com/publications/book.html) · [Publisher page](https://www.routledge.com/Behavioral-Political-Economy-and-Democratic-Theory-Fortifying-Democracy/Specian/p/book/9781032229737)
-
 ## Recent activity
 
 December 2026
@@ -71,3 +61,13 @@ August 2026 · Working paper
 Why AI adoption in higher education requires a new deal: the structural mismatch between generative AI and the organizational logic of universities, and a portfolio-based alternative to grades.
 
 [Read the overview →](https://petrspecian.com/publications/built-for-humans-only.html)
+
+![Cover of Behavioral Political Economy and Democratic Theory, Routledge 2022](https://petrspecian.com/assets/book-cover.jpg)
+
+## Book
+
+Published by Routledge, my first book *Behavioral Political Economy and Democratic Theory: Fortifying Democracy for the Digital Age* examines the friction between modern technology and human rationality within liberal democracies, from disinformation to extreme polarization.
+
+Using a behavioral economics approach, the book explores solutions to these issues while maintaining democratic values and optimizing democratic decision-making. It advocates for a behaviorally grounded theory of democracy and discusses how our understanding of human rationality’s limitations can help shape robust democratic institutions.
+
+[About the book](https://petrspecian.com/publications/book.html) · [Publisher page](https://www.routledge.com/Behavioral-Political-Economy-and-Democratic-Theory-Fortifying-Democracy/Specian/p/book/9781032229737)

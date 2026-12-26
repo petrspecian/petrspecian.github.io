@@ -866,7 +866,7 @@ Melzochová, Jitka, and Petr Špecián. 2015. "An Estimate of the Basic Income C
 ::: {.citation-list}
 Špecián, Petr. 2026. "Built for Humans Only? Why AI Adoption in Higher Education Requires a New Deal." SSRN working paper. [DOI](https://doi.org/10.2139/ssrn.7258922) · [Full text](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7258922) · [Overview](publications/built-for-humans-only.html)
 
-Špecián, Petr. 2026. "Digital Homunculi and Institutional Design: Breaking Through the Experimentation Bottleneck." arXiv:2409.00826. [DOI](https://doi.org/10.48550/arXiv.2409.00826) · [Full text](https://arxiv.org/abs/2409.00826) · [Overview](publications/digital-homunculi.html)
+Špecián, Petr. 2026. "Digital Homunculi and Institutional Design: Breaking Through the Experimentation Bottleneck." arXiv:2409.00826. First posted 2024, revised January 2026. [DOI](https://doi.org/10.48550/arXiv.2409.00826) · [Full text](https://arxiv.org/abs/2409.00826) · [Overview](publications/digital-homunculi.html)
 
 :::
 

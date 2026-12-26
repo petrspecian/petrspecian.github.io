@@ -10,7 +10,7 @@ Writes:
 Run from the site root:  python3 scripts/generate_publications.py
 
 Custom BibTeX fields the generator understands (see the comment block in the .bib):
-  featured, slug, summary, abstract, keywords, oastatus, oaurl, license, onlineyear,
+  featured, slug, summary, abstract, keywords, oastatus, oaurl, license, onlineyear, versionnote,
   titletrans, language, containerdoi, isbn
 """
 
@@ -319,6 +319,8 @@ def gen_page(e):
         meta.append(v)
     if e.get("onlineyear"):
         meta.append(f"first published online {e['onlineyear']}")
+    if e.get("versionnote"):
+        meta.append(e["versionnote"])
     if e.get("language") in LANG:
         meta.append({"cs": "In Czech", "sk": "In Slovak"}[LANG[e["language"]]])
     if oa:
@@ -329,19 +331,6 @@ def gen_page(e):
 
     if e.get("summary"):
         L.append(f'<p class="lede">{e["summary"]}</p>\n')
-
-    if e.get("abstract"):
-        L.append("## Abstract\n")
-        L.append(e["abstract"] + "\n")
-        if keywords(e):
-            L.append('<p class="chip-row">' + "".join(f'<span class="chip">{k}</span>' for k in keywords(e)) + "</p>\n")
-
-    L.append("## Citation\n")
-    L.append('::: {.citation-block}')
-    L.append(bibparse.citation(e))
-    if e.get("doi"):
-        L.append(f"\n<https://doi.org/{e['doi']}>")
-    L.append(':::\n')
 
     buttons = []
     ft = fulltext(e)
@@ -364,6 +353,19 @@ def gen_page(e):
         buttons.append(f"[{label}]({lk}){{.{cls}}}")
     if buttons:
         L.append('<p class="hero-actions">' + " ".join(buttons) + "</p>\n")
+
+    if e.get("abstract"):
+        L.append("## Abstract\n")
+        L.append(e["abstract"] + "\n")
+        if keywords(e):
+            L.append('<p class="chip-row">' + "".join(f'<span class="chip">{k}</span>' for k in keywords(e)) + "</p>\n")
+
+    L.append("## Citation\n")
+    L.append('::: {.citation-block}')
+    L.append(bibparse.citation(e))
+    if e.get("doi"):
+        L.append(f"\n<https://doi.org/{e['doi']}>")
+    L.append(':::\n')
 
     L.append("\n[← All publications](../publications.html)\n")
     return "\n".join(L)
