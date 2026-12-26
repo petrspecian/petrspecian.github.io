@@ -4,7 +4,7 @@ Canonical page: https://petrspecian.com/publications.html
 ORCID: https://orcid.org/0000-0003-2702-0354  
 Source of truth: bib/publications.bib  
 This file is generated; do not edit by hand.  
-Abstracts and full-text links: per-work pages under https://petrspecian.com/markdown/publications/ (all of them concatenated in https://petrspecian.com/llms-full.txt).
+Abstracts and full-text links: the "Details" address in each entry (all of them concatenated in https://petrspecian.com/llms-full.txt).
 
 ## Book
 

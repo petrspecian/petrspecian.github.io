@@ -378,7 +378,7 @@ def gen_markdown(entries):
          "ORCID: https://orcid.org/0000-0003-2702-0354  ",
          "Source of truth: bib/publications.bib  ",
          "This file is generated; do not edit by hand.  ",
-         f"Abstracts and full-text links: per-work pages under {SITE_URL}/markdown/publications/ "
+         f"Abstracts and full-text links: the \"Details\" address in each entry "
          f"(all of them concatenated in {SITE_URL}/llms-full.txt).", ""]
 
     def sect(t, items):

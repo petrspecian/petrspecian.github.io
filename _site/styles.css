@@ -113,8 +113,8 @@ main.content.column-page { max-width: none; padding-left: 0; padding-right: 0; }
 }
 .card-kicker { margin-bottom: 0.15rem; }
 .chip-row, .project-meta { display: block; margin: 0.4rem 0 0.8rem; }
-.chip { border: 0; padding: 0; background: transparent; }
-.chip + .chip::before { content: "·"; margin: 0 0.5em; }
+.chip { display: inline-block; border: 0; padding: 0; background: transparent; }
+.chip:not(:last-child)::after { content: "·"; margin: 0 0.5em; }
 .publication-meta { margin: 0.2rem 0 0.5rem; }
 .lede { font-size: 1.15rem; line-height: 1.55; max-width: 62ch; margin: 0.2rem 0 1.4rem; color: var(--ink); }
 
@@ -197,6 +197,7 @@ p.hero-actions { margin: 1.4rem 0; }
 
 .citation-block { background: var(--tint); border-radius: 4px; padding: 1rem 1.2rem; margin: 0.6rem 0 1.4rem; font-size: 0.98rem; }
 .citation-block p:last-child { margin-bottom: 0; }
+.citation-block a { overflow-wrap: anywhere; }
 .callout-note { background: var(--tint); border: 0 !important; border-radius: 4px !important; }
 .callout-note .callout-icon { display: none; }
 

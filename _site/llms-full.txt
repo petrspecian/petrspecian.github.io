@@ -45,7 +45,7 @@ His central claim is that modern institutions were designed on the assumption th
 - Špecián, Petr. 2022. *Behavioral Political Economy and Democratic Theory: Fortifying Democracy for the Digital Age*. Routledge Frontiers of Political Economy. New York: Routledge.
 
 Full list: https://petrspecian.com/markdown/publications.md  
-Abstracts and full-text links, one Markdown file per work: https://petrspecian.com/markdown/publications/  
+Abstracts and full-text links, one Markdown file per work: listed under "Individual works" in https://petrspecian.com/llms.txt  
 The whole site as one Markdown file: https://petrspecian.com/llms-full.txt
 
 ## Education
@@ -1059,7 +1059,7 @@ Canonical page: https://petrspecian.com/publications.html
 ORCID: https://orcid.org/0000-0003-2702-0354  
 Source of truth: bib/publications.bib  
 This file is generated; do not edit by hand.  
-Abstracts and full-text links: per-work pages under https://petrspecian.com/markdown/publications/ (all of them concatenated in https://petrspecian.com/llms-full.txt).
+Abstracts and full-text links: the "Details" address in each entry (all of them concatenated in https://petrspecian.com/llms-full.txt).
 
 ## Book
 
