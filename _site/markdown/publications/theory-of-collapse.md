@@ -1,4 +1,4 @@
-<!-- https://petrspecian.com/publications/theory-of-collapse.html · Markdown twin of the HTML page, generated 2026-12-25 -->
+<!-- https://petrspecian.com/publications/theory-of-collapse.html · Markdown twin of the HTML page, generated 2026-12-26 -->
 
 # Konec se blíží? Kritické připomínky k teorii kolapsů
 

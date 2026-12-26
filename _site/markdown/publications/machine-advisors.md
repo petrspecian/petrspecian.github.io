@@ -1,4 +1,4 @@
-<!-- https://petrspecian.com/publications/machine-advisors.html · Markdown twin of the HTML page, generated 2026-12-25 -->
+<!-- https://petrspecian.com/publications/machine-advisors.html · Markdown twin of the HTML page, generated 2026-12-26 -->
 
 # Machine Advisors: Integrating Large Language Models Into Democratic Assemblies
 

@@ -1,4 +1,4 @@
-<!-- https://petrspecian.com/publications/book.html · Markdown twin of the HTML page, generated 2026-12-25 -->
+<!-- https://petrspecian.com/publications/book.html · Markdown twin of the HTML page, generated 2026-12-26 -->
 
 # Behavioral Political Economy and Democratic Theory
 

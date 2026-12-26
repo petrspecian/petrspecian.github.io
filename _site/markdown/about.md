@@ -1,4 +1,4 @@
-<!-- https://petrspecian.com/about.html · Markdown twin of the HTML page, generated 2026-12-25 -->
+<!-- https://petrspecian.com/about.html · Markdown twin of the HTML page, generated 2026-12-26 -->
 
 # About
 
@@ -8,7 +8,7 @@ I am an Assistant Professor in the Department of Political Science at the Instit
 
 My work combines conceptual analysis with institutional design. I am particularly interested in technologies that expand access to expertise, accelerate experimentation, and make complex organizations more adaptive, while remaining attentive to legitimacy, inequality, accountability, and human autonomy.
 
-I teach and speak in Czech and English.
+I teach and write in Czech and English.
 
 ### Education
 
